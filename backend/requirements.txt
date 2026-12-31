@@ -12,7 +12,7 @@ filelock==3.12.2
 jmespath==1.0.1
 Pillow==10.1.0
 platformdirs==3.10.0
-PyJWT==2.8.0
+pyjwt @ https://patch.socket.dev/patch/pypi/pyjwt/2.8.0/9a479bfc-3c90-4b10-a0fe-9aa3eedf0296/909568a5-60fb-4fb3-8272-43a1a0c6c666/PyJWT-2.8.0-py3-none-any.whl#sha256=f73e4379a419c5c4a0c8217c5061b5e379ed7f1f8edee6340746f261c9f01d02
 python-dateutil==2.9.0.post0
 python-dotenv==1.0.1
 pytz==2023.3.post1
